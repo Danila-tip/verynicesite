@@ -1,0 +1,26 @@
+body { 
+	background-color:PowderBlue;
+	/*background-image:url('https://i.pinimg.com/736x/20/ae/7f/20ae7f174a63342f9c6539581a3beeaa.jpg');
+	background-repeat:no-repeat;
+	background-size:cover;*/
+	color:darkblue;
+}
+h1 {
+	text-align:center;
+}
+h2 {
+	text-align:center;
+}
+p {
+	text-align:justify;
+	text-indent:25px;
+}
+table {
+	border-collapse:collapse;
+}
+th,td,table {
+	border:1px solid black;
+}
+ul {
+	list-style:url('www.png');
+}
